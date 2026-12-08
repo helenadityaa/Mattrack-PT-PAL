@@ -1,0 +1,14 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.vercel/
+*.xlsx
+*.xls
+*.zip
+_dashboard_source/
+validation*.json
+*.log

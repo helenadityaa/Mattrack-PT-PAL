@@ -1,0 +1,8 @@
+{
+    "functions":  {
+                      "web.py":  {
+                                     "includeFiles":  "DashboardUI.html"
+                                 }
+                  },
+    "$schema":  "https://openapi.vercel.sh/vercel.json"
+}
