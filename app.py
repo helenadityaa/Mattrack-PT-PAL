@@ -3,6 +3,7 @@ import os
 import re
 import datetime as dt
 
+import certifi
 import psycopg
 from psycopg.rows import dict_row
 from fastapi import FastAPI, HTTPException
@@ -59,7 +60,7 @@ def get_connection():
     return psycopg.connect(
         dsn,
         sslmode="verify-full",
-        sslrootcert="system",
+        sslrootcert=certifi.where(),
         row_factory=dict_row,
     )
 
