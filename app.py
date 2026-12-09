@@ -48,13 +48,21 @@ FIELDS = [
 ]
 
 
+
 def get_connection():
     dsn = os.environ.get("DATABASE_URL")
     if not dsn:
         raise RuntimeError(
             "DATABASE_URL belum tersedia di environment."
         )
-    return psycopg.connect(dsn, row_factory=dict_row)
+
+    return psycopg.connect(
+        dsn,
+        sslmode="verify-full",
+        sslrootcert="system",
+        row_factory=dict_row,
+    )
+
 
 
 def iso(value):
